@@ -1,0 +1,16 @@
+C:\Users\aliye\Desktop\dailyhealth\bin\Debug\net8.0-windows\dailyhealth.exe
+C:\Users\aliye\Desktop\dailyhealth\bin\Debug\net8.0-windows\dailyhealth.deps.json
+C:\Users\aliye\Desktop\dailyhealth\bin\Debug\net8.0-windows\dailyhealth.runtimeconfig.json
+C:\Users\aliye\Desktop\dailyhealth\bin\Debug\net8.0-windows\dailyhealth.dll
+C:\Users\aliye\Desktop\dailyhealth\bin\Debug\net8.0-windows\dailyhealth.pdb
+C:\Users\aliye\Desktop\dailyhealth\obj\Debug\net8.0-windows\dailyhealth.Form1.resources
+C:\Users\aliye\Desktop\dailyhealth\obj\Debug\net8.0-windows\dailyhealth.csproj.GenerateResource.cache
+C:\Users\aliye\Desktop\dailyhealth\obj\Debug\net8.0-windows\dailyhealth.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aliye\Desktop\dailyhealth\obj\Debug\net8.0-windows\dailyhealth.AssemblyInfoInputs.cache
+C:\Users\aliye\Desktop\dailyhealth\obj\Debug\net8.0-windows\dailyhealth.AssemblyInfo.cs
+C:\Users\aliye\Desktop\dailyhealth\obj\Debug\net8.0-windows\dailyhealth.csproj.CoreCompileInputs.cache
+C:\Users\aliye\Desktop\dailyhealth\obj\Debug\net8.0-windows\dailyhealth.dll
+C:\Users\aliye\Desktop\dailyhealth\obj\Debug\net8.0-windows\refint\dailyhealth.dll
+C:\Users\aliye\Desktop\dailyhealth\obj\Debug\net8.0-windows\dailyhealth.pdb
+C:\Users\aliye\Desktop\dailyhealth\obj\Debug\net8.0-windows\dailyhealth.genruntimeconfig.cache
+C:\Users\aliye\Desktop\dailyhealth\obj\Debug\net8.0-windows\ref\dailyhealth.dll
